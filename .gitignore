@@ -3,3 +3,5 @@
 
 # KiCad
 *.lck
+*.kicad_prl
+*-backups/
